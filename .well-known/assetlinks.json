@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lumiardigital.app",
+      "sha256_cert_fingerprints": [
+        "D6:30:37:3E:F2:FF:A1:9E:14:C2:75:4F:A9:8A:9B:D3:0D:F6:80:5D:B2:83:B2:B6:1F:FF:79:02:0F:2E:1E:A9"
+      ]
+    }
+  }
+]
